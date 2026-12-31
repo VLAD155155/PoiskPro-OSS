@@ -1,0 +1,26 @@
+# Keep personal files, local indexes and build outputs out of Git by default.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/LICENSE
+!/build.ps1
+!/src/
+!/src/App.il
+!/src/Cad.il
+!/src/CadText.il
+!/src/CadText.runtimeconfig.json
+!/src/Documents.il
+!/src/Readers.il
+!/src/Reports.il
+!/src/Search.il
+!/src/SystemData.il
+!/src/Viewer.il
+!/src/Window.il
+!/tests/
+!/tests/Smoke.cs
+!/vendor/
+!/vendor/ACadSharp.dll
+!/vendor/CAD-LICENSE.txt
+!/vendor/pdfium.dll
+!/vendor/pdfium-notices.txt
